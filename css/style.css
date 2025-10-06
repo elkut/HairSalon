@@ -1,0 +1,71 @@
+/* Box Model Hack */
+* {
+  box-sizing: border-box;
+}
+
+/* Clear fix hack */
+.clearfix:after {
+  content: ".";
+  display: block;
+  clear: both;
+  visibility: hidden;
+  line-height: 0;
+  height: 0;
+}
+
+.clear {
+  clear: both;
+}
+
+/******************************************
+/* BASE STYLES
+/*******************************************/
+
+body {}
+
+
+/******************************************
+/* LAYOUT
+/*******************************************/
+header nav * {
+  float: left;
+}
+
+header nav {
+  padding: 15px;
+
+}
+
+header ul {
+  width: 60%;
+  margin: 0 auto;
+}
+
+header ul li {
+  width: 15%;
+  list-style: none;
+}
+
+header a {
+  text-decoration: none;
+  color: black;
+}
+
+nav>a {
+  width: 20%;
+}
+
+nav>a:first-of-type {
+  text-align: center;
+  font-size: 25px;
+  margin-top: -5px;
+}
+
+
+
+
+footer {}
+
+/******************************************
+/* ADDITIONAL STYLES
+/*******************************************/
