@@ -64,8 +64,92 @@ nav>a:first-of-type {
 
 
 
+
 footer {}
 
 /******************************************
 /* ADDITIONAL STYLES
 /*******************************************/
+
+.top-sect {
+  background-image: url('../img/top-2.jpg');
+  background-size: cover;
+  height: auto;
+}
+
+.top-sect * {
+  padding-left: 50px;
+}
+
+.top-sect>h1 {
+  margin: 0;
+  padding-top: 45px;
+  padding-bottom: 25px;
+  font-size: 65px;
+}
+
+.top-sect>div button,
+.momentum-sect button {
+  padding: 0;
+  margin-top: 25px;
+  width: 200px;
+  height: 40px;
+}
+
+.top-sect button:first-child,
+.momentum-sect button {
+  background-color: black;
+  color: white;
+}
+
+.discount-container {
+  background-color: black;
+  color: white;
+  width: 15%;
+  margin-left: 50px;
+  margin-top: 30px;
+  padding: 10px;
+}
+
+.discount-container * {
+  padding: 0;
+  margin: 0;
+}
+
+.discount-container p {
+  padding: 15px;
+}
+
+.discount-container .discount {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.list-container {
+  background-color: aliceblue;
+  width: 100%;
+  overflow: hidden;
+  padding-top: 50px;
+  padding-bottom: 20px;
+  padding-left: 0;
+}
+
+.list-container div {
+  padding: 0;
+  float: left;
+  width: 33.33333%;
+  text-align: center;
+}
+
+.momentum-sect img {
+  width: 500px;
+  height: 500px;
+}
+
+.momentum-sect div {
+  padding: 50px;
+  background-color: aliceblue;
+  float: left;
+  width: 50%;
+  height: 600px;
+}
